@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Aadi Plumbing Service | Abhanpur Raipur</title>
+
+  <meta name="description"
+        content="Aadi Plumbing Service - Professional plumbing services in Abhanpur, Raipur and nearby areas.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #102033;
+      background: #f7fbff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    /* Header */
+    header {
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    }
+
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0879d1;
+    }
+
+    .logo span {
+      color: #19a7e8;
+    }
+
+    nav a {
+      margin-left: 25px;
+      font-weight: 600;
+      color: #34495e;
+    }
+
+    nav a:hover {
+      color: #0879d1;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 9px;
+      background: #0879d1;
+      color: white;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .btn.alt {
+      background: #19a7e8;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(120deg, #eaf7ff, #ffffff);
+      padding: 80px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #dff3ff;
+      color: #0879d1;
+      padding: 7px 13px;
+      border-radius: 30px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(40px, 6vw, 68px);
+      line-height: 1.05;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      color: #536579;
+      max-width: 650px;
+      margin-bottom: 28px;
+    }
+
+    .hero-card {
+      background: #0879d1;
+      color: white;
+      padding: 32px;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(8,121,209,0.25);
+    }
+
+    .pipe {
+      font-size: 75px;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Sections */
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .section-title h2 {
+      font-size: 36px;
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      color: #66788a;
+    }
+
+    /* Services */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(16,32,51,0.06);
+      border: 1px solid #e8f0f5;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(16,32,51,0.12);
+    }
+
+    .icon {
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #68798a;
+    }
+
+    /* About */
+    .about {
+      background: #102033;
+      color: white;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .about p {
+      color: #c9d5df;
+      margin: 14px 0;
+    }
+
+    .ticks {
+      display: grid;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .ticks div {
+      font-weight: 700;
+    }
+
+    /* CTA */
+    .cta {
+      background: #0879d1;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      border-radius: 20px;
+    }
+
+    .cta h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .cta p {
+      margin-bottom: 22px;
+    }
+
+    /* Contact */
+    .contact {
+      background: #eaf7ff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+    }
+
+    .contact-box p {
+      margin: 14px 0;
+      color: #596d80;
+    }
+
+    /* Footer */
+    footer {
+      background: #071522;
+      color: #b9c7d3;
+      text-align: center;
+      padding: 28px;
+    }
+
+    /* Mobile */
+    @media (max-width: 800px) {
+
+      nav {
+        display: none;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 55px 0;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      h1 {
+        font-size: 46px;
+      }
+
+      .btn {
+        margin-top: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+
+      <div class="logo">
+        Aadi <span>Plumbing Service</span>
+      </div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn" href="tel:+918516098296">
+        Call Now
+      </a>
+
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+      <div>
+
+        <span class="badge">
+          🔧 Trusted Plumbing Service
+        </span>
+
+        <h1>
+          Fast, Reliable & Professional Plumbing
+        </h1>
+
+        <p>
+          Aadi Plumbing Service provides reliable plumbing
+          solutions for homes, shops and offices in
+          Abhanpur, Raipur and nearby areas.
+        </p>
+
+        <a class="btn" href="tel:+918516098296">
+          📞 Call Now
+        </a>
+
+        <a class="btn alt"
+           href="https://wa.me/918516098296"
+           target="_blank">
+          💬 WhatsApp
+        </a>
+
+      </div>
+
+
+      <div class="hero-card">
+
+        <div class="pipe">
+          🔧
+        </div>
+
+        <h2>
+          Need a Plumber?
+        </h2>
+
+        <p>
+          Quick help for leakage, pipe repair,
+          taps, drainage and bathroom plumbing.
+        </p>
+
+        <br>
+
+        <strong>
+          📞 85160 98296
+        </strong>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SERVICES -->
+  <section id="services">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>
+          Our Plumbing Services
+        </h2>
+
+        <p>
+          Professional solutions for your everyday
+          plumbing needs.
+        </p>
+
+      </div>
+
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="icon">🚰</div>
+          <h3>Tap & Faucet Repair</h3>
+          <p>
+            Repair and replacement of taps,
+            faucets and plumbing fittings.
+          </p>
+        </div>
+
+
+        <div class="card">
+          <div class="icon">💧</div>
+          <h3>Leakage Repair</h3>
+          <p>
+            Find and fix water leakage in pipes,
+            taps and connections.
+          </p>
+        </div>
+
+
+        <div class="card">
+          <div class="icon">🔩</div>
+          <h3>Pipe Installation</h3>
+          <p>
+            New water lines, pipe fitting
+            and replacement work.
+          </p>
+        </div>
+
+
+        <div class="card">
+          <div class="icon">🚿</div>
+          <h3>Bathroom Fitting</h3>
+          <p>
+            Installation of shower, basin,
+            commode and bathroom accessories.
+          </p>
+        </div>
+
+
+        <div class="card">
+          <div class="icon">🛁</div>
+          <h3>Water Tank Service</h3>
+          <p>
+            Water tank connections,
+            inlet/outlet pipe work and repairs.
+          </p>
+        </div>
+
+
+        <div class="card">
+          <div class="icon">🌀</div>
+          <h3>Drainage Solutions</h3>
+          <p>
+            Drain blockage and drainage
+            pipe repair services.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+
+    <div class="container about-grid">
+
+      <div>
+
+        <h2>
+          Why Choose Aadi Plumbing Service?
+        </h2>
+
+        <p>
+          We focus on quality workmanship,
+          honest service and practical plumbing
+          solutions.
+        </p>
+
+        <div class="ticks">
+
+          <div>
+            ✓ Experienced & skilled plumbing work
+          </div>
+
+          <div>
+            ✓ Clean and professional service
+          </div>
+
+          <div>
+            ✓ Reliable repair solutions
+          </div>
+
+          <div>
+            ✓ Residential & commercial plumbing
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div>
+
+        <h2>
+          Our Promise
+        </h2>
+
+        <p>
+          Plumbing problems can interrupt your
+          daily life. Our goal is to provide
+          quick, professional and long-lasting
+          solutions.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CTA -->
+  <section>
+
+    <div class="container">
+
+      <div class="cta">
+
+        <h2>
+          Plumbing Problem?
+          We Can Help!
+        </h2>
+
+        <p>
+          Contact Aadi Plumbing Service today.
+        </p>
+
+        <a class="btn alt"
+           href="tel:+918516098296">
+          📞 Call 85160 98296
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+
+    <div class="container">
+
+      <div class="section-title">
+
+        <h2>
+          Contact Aadi Plumbing Service
+        </h2>
+
+        <p>
+          Available in Abhanpur, Raipur
+          and nearby areas.
+        </p>
+
+      </div>
+
+
+      <div class="contact-grid">
+
+        <div class="contact-box">
+
+          <h3>
+            Get in Touch
+          </h3>
+
+          <p>
+            📞 <strong>Phone:</strong>
+            85160 98296
+          </p>
+
+          <p>
+            💬 <strong>WhatsApp:</strong>
+            85160 98296
+          </p>
+
+          <p>
+            📍 <strong>Service Area:</strong>
+            Abhanpur, Raipur & Nearby Areas
+          </p>
+
+          <p>
+            🕒 <strong>Working Hours:</strong>
+            Mon – Sun, 8:00 AM – 8:00 PM
+          </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+          <h3>
+            Book a Plumbing Service
+          </h3>
+
+          <p>
+            अपनी plumbing problem, location और
+            preferred time WhatsApp पर भेजें।
+          </p>
+
+          <br>
+
+          <a class="btn"
+             href="tel:+918516098296">
+            📞 Call Now
+          </a>
+
+          <a class="btn alt"
+             href="https://wa.me/918516098296"
+             target="_blank">
+            💬 WhatsApp
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>
+      © <span id="year"></span>
+      Aadi Plumbing Service.
+      All Rights Reserved.
+    </p>
+
+    <p>
+      Abhanpur, Raipur, Chhattisgarh
+    </p>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
